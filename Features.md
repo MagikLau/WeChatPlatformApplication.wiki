@@ -1,0 +1,4 @@
+- Simplify work in teaching assistant by using WeChatPlatform.
+- Integrate SpringBoot, SpringSecurity, SpringMVC , SpringDataJPA framework to achieve after end of the Web  project.
+- Using JQuery, WeUI to achieve after end of the Web project.
+- Integrate FastBootWeiXin to achieve the WeChat project.
