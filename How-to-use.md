@@ -96,7 +96,12 @@
 
 #### DebugEnvironment
 - IntelliJ IDEA ``` -> Run/Debug Configurations -> Remote -> Settings - Host & port```
-  After setting host, port and version of JVM, you'll see auto-generated command: ```-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=8080```, use it to your server command line: 
+
+  After setting host, port and version of JVM, you'll see auto-generated command: 
+
+  ```-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=8080```, 
+
+  use it to your server command line: 
   ```shell
   java -jar -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=8080 WeChatPlatformApplication-1.0-SNAPSHOT.jar
   ```
