@@ -1,0 +1,1 @@
+[Home](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Home) - [FAQ](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ) - [FastBootWeiXin](https://github.com/FastBootWeixin/FastBootWeixin)
