@@ -2,7 +2,7 @@ First, this project is deployed outside the network environment because it needs
 
 Here is my run-time environment: 
 
-### [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#RunTimeEnvironment)
+### [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#runtimeenvironment)
 
 - AliCloud ECS实例 
 
@@ -51,7 +51,7 @@ Here is my run-time environment:
 
 This dev environment goes with it: 
 
-### [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#DevEnvironment)
+### [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#devenvironment)
 
 - Windows  ```··> systeminfo```
 
@@ -102,7 +102,7 @@ This dev environment goes with it:
 
   ###  
 
-### [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Configuration)
+### [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#configuration)
 
 #### 服务器安全组配置需放通端口
 
@@ -178,7 +178,7 @@ server.port=443
 
    
 
-#### [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Run-on-Server)
+#### [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#run-on-server)
 
 1. 使用 XShell 6 配置服务器连接，正常连接服务器
 
@@ -247,26 +247,26 @@ server.port=443
    [root@xxxxx ~]# nohup java -jar WeChatPlatformApplication-1.0-SNAPSHOT.jar &
    ```
 
-#### [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Remote-Debug)
+#### [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#remote-debug)
 
 1. Open IDEA, find the Edit Configuration.
-   ![RemoteDebug01](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/RemoteDebug01.png)
+   ![RemoteDebug01](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/RemoteDebug01.png)
 
 2. Remote，一开始可能没有Remote配置，新建一个即可
 
-   ![RemoteDebug02](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/RemoteDebug02.png)
+   ![RemoteDebug02](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/RemoteDebug02.png)
 
 3. 选择远端服务器上运行的JVM版本，这里是Java8于是选择5 - 8
 
-   ![RemoteDebug03](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/RemoteDebug03.png)
+   ![RemoteDebug03](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/RemoteDebug03.png)
 
 4. 配置Host和Port，Host是远端服务器的ip，port自定一个端口(需配合安全组的设置，这里用的8080，小心别和Tomcat冲突了)
 
-   ![RemoteDebug04](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/RemoteDebug04.png)
+   ![RemoteDebug04](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/RemoteDebug04.png)
 
 5. 点这串参数右边的复制按钮，然后OK
 
-   ![RemoteDebug05](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/RemoteDebug05.png)
+   ![RemoteDebug05](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/RemoteDebug05.png)
 
 6. 服务器运行命令，等待连接
 
@@ -290,6 +290,6 @@ server.port=443
 
 1. Idea里选择刚才的配置，点击"小虫子"进行调试
 
-   ![RemoteDebug06](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/RemoteDebug06.png)
+   ![RemoteDebug06](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/RemoteDebug06.png)
 
 2. Break-Point. Debug it.
