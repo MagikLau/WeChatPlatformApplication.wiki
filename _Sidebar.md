@@ -4,14 +4,14 @@
 
 ## [How to use](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use)
 
-- [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#RunTimeEnvironment)
-- [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#DevEnvironment)
+- [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#runtimeenvironment)
+- [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#devenvironment)
 - [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#configuration)
   - 服务器安全组配置
   - 服务器端口配置
   - 微信号配置[测试号]
-- [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Run-on-Server)
-- [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Remote-Debug)
+- [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#run-on-server)
+- [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#remote-debug)
 
 ## [Stack](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Stack)
 
