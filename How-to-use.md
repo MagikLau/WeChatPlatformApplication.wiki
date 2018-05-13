@@ -1,5 +1,3 @@
-[TOC]
-
 First, this project is deployed outside the network environment because it needs to connect WeChat server. Meanwhile it's too much trouble to configure internal network penetration in the campus network environment. So, choosing the Cloud Server is your best choice.
 
 Here is my run-time environment: 
@@ -180,7 +178,7 @@ server.port=443
 
    
 
-#### [Run on Server](#RunOnServer)
+#### [Run on Server](#Run-on-Server)
 
 1. 使用 XShell 6 配置服务器连接，正常连接服务器
 
@@ -249,7 +247,7 @@ server.port=443
    [root@xxxxx ~]# nohup java -jar WeChatPlatformApplication-1.0-SNAPSHOT.jar &
    ```
 
-#### [Remote Debug](#RemoteDebug)
+#### [Remote Debug](#Remote-Debug)
 
 1. Open IDEA, find the Edit Configuration.
    ![RemoteDebug01](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/RemoteDebug01.png)

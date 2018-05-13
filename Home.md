@@ -8,28 +8,28 @@ Welcome to the WeChatPlatformApplication wiki!
 
 ## [How to use](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use)
 
-- ### [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#RunTimeEnvironment)
+* [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#RunTimeEnvironment)
 
-- ### [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#DevEnvironment)
+* [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#DevEnvironment)
 
-- ### [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Configuration)
+* [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Configuration)
 
-  - ### 服务器安全组配置
+  * 服务器安全组配置
 
-  - ### 服务器端口配置
+  * 服务器端口配置
 
-  - ### 微信号配置[测试号]
+  * 微信号配置[测试号]
 
-- ### Run on Server
+* [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Run-on-Server)
 
-- ### Remote Debug
+* [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Remote-Debug)
 
-## Stack
+## [Stack](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Stack)
 
-## Introduction
+## [Introduction](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Introduction)
 
-## FAQ
+## [FAQ](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ)
 
-## Special thanks & Credits
+## [Special thanks & Credits](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Special-thanks-&-Credits)
 
-## Reference
+## [Reference](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Reference)
