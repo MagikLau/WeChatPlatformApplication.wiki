@@ -6,7 +6,7 @@
 
 - [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#RunTimeEnvironment)
 - [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#DevEnvironment)
-- [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Configuration)
+- [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#configuration)
   - 服务器安全组配置
   - 服务器端口配置
   - 微信号配置[测试号]
