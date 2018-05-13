@@ -1,5 +1,5 @@
 System Structure Diagram:
 
-[![SystemStructureDiagram](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/SystemStructureDiagram.png)](./Wiki/SystemStructureDiagram.png)
+[![SystemStructureDiagram](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/SystemStructureDiagram.png)](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/SystemStructureDiagram.png)
 
 emmmm, I think this diagram is enough to describe this system.
