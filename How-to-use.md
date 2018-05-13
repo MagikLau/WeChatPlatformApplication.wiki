@@ -2,7 +2,7 @@ First, this project is deployed outside the network environment because it needs
 
 Here is my run-time environment: 
 
-### [RunTimeEnvironment](#RunTimeEnvironment)
+### [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#RunTimeEnvironment)
 
 - AliCloud ECS实例 
 
@@ -51,7 +51,7 @@ Here is my run-time environment:
 
 This dev environment goes with it: 
 
-### [DevEnvironment](#DevEnvironment)
+### [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#DevEnvironment)
 
 - Windows  ```··> systeminfo```
 
@@ -102,7 +102,7 @@ This dev environment goes with it:
 
   ###  
 
-### [Configuration](#Configuration)
+### [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Configuration)
 
 #### 服务器安全组配置需放通端口
 
@@ -178,7 +178,7 @@ server.port=443
 
    
 
-#### [Run on Server](#Run-on-Server)
+#### [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Run-on-Server)
 
 1. 使用 XShell 6 配置服务器连接，正常连接服务器
 
@@ -247,7 +247,7 @@ server.port=443
    [root@xxxxx ~]# nohup java -jar WeChatPlatformApplication-1.0-SNAPSHOT.jar &
    ```
 
-#### [Remote Debug](#Remote-Debug)
+#### [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Remote-Debug)
 
 1. Open IDEA, find the Edit Configuration.
    ![RemoteDebug01](D:/Work/WorkSpace/IdeaProjects/WeChatPlatformTest/Wiki/RemoteDebug01.png)
