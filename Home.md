@@ -6,23 +6,36 @@ Welcome to the WeChatPlatformApplication wiki!
 
 ## [How to use](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use)
 
-* [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#RunTimeEnvironment)
+* [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#runtimeenvironment)
 
-* [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#DevEnvironment)
+* [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#devenvironment)
 
-* [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Configuration)
+* [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#configuration)
 
-  * 服务器安全组配置
+  * [服务器安全组配置](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##server-securitygroup)
 
-  * 服务器端口配置
+  * [服务器端口配置](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##server-port)
 
-  * 微信号配置[测试号]
+  * [微信号配置[测试号]](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##wechat)
 
-* [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Run-on-Server)
+* [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#run-on-server)
 
-* [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#Remote-Debug)
+* [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#remote-debug)
 
 ## [Stack](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Stack)
+
+- JQuery
+  - Ajax
+- WeUI
+- FreeMarker
+- Spring Security
+- Spring MVC
+- Spring Boot
+  - FastBootWeiXin { [![Travis](https://travis-ci.org/FastBootWeixin/FastBootWeixin.svg?branch=master)](http://weixin.mxixm.com)[![Maven Central](https://img.shields.io/badge/maven--central-0.5.1-blue.svg)](http://search.maven.org/#artifactdetails%7Ccom.mxixm%7Cfastboot-weixin%7C0.5.1%7Cjar)[![License](http://img.shields.io/:license-apache-brightgreen.svg)](http://www.apache.org/licenses/LICENSE-2.0.html)[![QQ群](https://img.shields.io/badge/chat-on%20QQ-blue.svg)](https://jq.qq.com/?_wv=1027&k=5iRu13U)}
+- Spring Data JPA
+  - Hibernate
+- MySQL
+- Maven
 
 ## [Introduction](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Introduction)
 
@@ -31,3 +44,11 @@ Welcome to the WeChatPlatformApplication wiki!
 ## [Special thanks & Credits](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Special-thanks-&-Credits)
 
 ## [Reference](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Reference)
+
+- [registration-login-spring-hsql](https://hellokoding.com/registration-and-login-example-with-spring-security-spring-boot-spring-data-jpa-hsql-jsp/)
+- [FastBootWeiXin](https://github.com/FastBootWeixin/FastBootWeixin)
+- [WeUI](https://github.com/Tencent/weui)
+- [WeChatPlatform](https://mp.weixin.qq.com/)
+- [How-To-Ask-Questions-The-Smart-Way](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/master/README-zh_CN.md)
+- [how_to_choose_free_software_licenses](http://www.ruanyifeng.com/blog/2011/05/how_to_choose_free_software_licenses.html)
+- [GitHub Wiki 页面的添加和设置](https://lpd-ios.github.io/2017/07/11/GitHub-Wiki-Introduction/)

@@ -104,7 +104,7 @@ This dev environment goes with it:
 
 ### [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#configuration)
 
-#### 服务器安全组配置需放通端口
+#### [服务器安全组配置需放通端口](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##server-securitygroup)
 
 ```shell
 Linux SSH登录   
@@ -119,7 +119,7 @@ MySQL监听服务
   - 3306
 ```
 
-#### 服务器端口配置
+#### [服务器端口配置](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##server-port)
 
 (HTTP用80，HTTPS用443，本项目用的HTTP)
 
@@ -132,7 +132,7 @@ server.port=80
 server.port=443
 ```
 
-#### 微信号配置[测试号]
+#### [微信号配置[测试号]](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##wechat)
 
 1. 测试号申请：[链接](https://mp.weixin.qq.com/debug/cgi-bin/sandbox?t=sandbox/login)
 

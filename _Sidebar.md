@@ -7,9 +7,9 @@
 - [RunTimeEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#runtimeenvironment)
 - [DevEnvironment](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#devenvironment)
 - [Configuration](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#configuration)
-  - 服务器安全组配置
-  - 服务器端口配置
-  - 微信号配置[测试号]
+  - [服务器安全组配置](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##server-securitygroup)
+  - [服务器端口配置](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##server-port)
+  - [微信号配置[测试号]](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use##wechat)
 - [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#run-on-server)
 - [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#remote-debug)
 
