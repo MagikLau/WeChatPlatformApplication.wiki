@@ -66,7 +66,7 @@ POST请求会被微信服务器自动转换成GET请求；不使用域名会有�
 
 学号绑定功能由于不能通过动态修改微信菜单，则只能通过页面重定向完成
 
-### [3.3 报错被吞](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ#33-%E6%8A%A5%E9%94%99%E8%A2%AB%E5%90%9E)
+### 3.3 报错被吞
 
 由于一开始学SpringBoot使用了 [Spring Boot基础教程](http://blog.didispace.com/Spring-Boot%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B/) 中的全局异常处理类，导致当中把异常给吞了，在整个项目查看日志报错时带来了严重阻碍，到后期才得到处理，耗费了相当多精力才找到源头，详见 [issue-[SpelEvaluationException]异常报错](https://github.com/FastBootWeixin/FastBootWeixin/issues/10)。
 
@@ -100,8 +100,12 @@ POST请求会被微信服务器自动转换成GET请求；不使用域名会有�
 
 ## 6. wiki编写
 
-### 6.1 与ReadMe的详略分配
+### 6.1 编写目的
 
-项目的ReadMe进行
+#### 6.1.1 与ReadMe的详略分配
 
-### 6.2 与论文的详略分配
+项目的ReadMe进行删减，主要保留一二三级标题，转移内容到wiki进行介绍。
+
+#### 6.1.2 与论文的详略分配
+
+一开始把过多的实践经历放到了论文里，导致毕业论文写了一半，字数就快超20k了……故现论文主要介绍理论和设计部分，实践和实现均通过项目wiki来介绍，尽量做到详略得当。（尤其是FAQ占了较大篇章……
