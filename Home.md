@@ -6,7 +6,7 @@ Welcome to the WeChatPlatformApplication wiki!
 
 欲通过微信公众平台优化处理步骤：专业方向选择{教学办发布专业方向统计的通知→学生进行专业方向选择→教学办进行统计}
 
-## [Features](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Features)
+## Features
 
 - Simplify [work in teaching assistant](https://github.com/LauItachi/WeChatPlatformApplication/wiki) by using WeChatPlatform.
 - Integrate SpringBoot, SpringSecurity, SpringMVC , SpringDataJPA framework to achieve after end of the Web  project.
@@ -29,7 +29,7 @@ Welcome to the WeChatPlatformApplication wiki!
 
 * [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#remote-debug)
 
-## [Stack](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Stack)
+## Stack
 
 - JQuery
   - Ajax
@@ -62,7 +62,7 @@ Welcome to the WeChatPlatformApplication wiki!
 
 ## [Special thanks & Credits](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Special-thanks-&-Credits)
 
-## [Reference](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Reference)
+## Reference
 
 - [registration-login-spring-hsql](https://hellokoding.com/registration-and-login-example-with-spring-security-spring-boot-spring-data-jpa-hsql-jsp/)
 - [FastBootWeiXin](https://github.com/FastBootWeixin/FastBootWeixin)
