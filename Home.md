@@ -2,13 +2,13 @@ Welcome to the WeChatPlatformApplication wiki!
 
 本项目用于毕业设计，目标搭建Web应用和微信应用，实现自建数据库管理和微信订阅号的接口调用。
 
-最初想法来源：专业方向选择{教学办发布专业方向统计的通知→教学办通知班长领取统计表格→教学办发放统计表格给各班班长→班长到每个同学处统计→同学选择专业方向并签名确认→班长确认统计完成→班长上交表格到教学办→教学办进行统计}[work in teaching assistant](https://github.com/LauItachi/WeChatPlatformApplication/wiki#work-in-teaching-assistant)，步骤过长，处理复杂，效率不高
+最初想法来源：专业方向选择{教学办发布专业方向统计的通知→教学办通知班长领取统计表格→教学办发放统计表格给各班班长→班长到每个同学处统计→同学选择专业方向并签名确认→班长确认统计完成→班长上交表格到教学办→教学办进行统计}，步骤过长，处理复杂，效率不高
 
 欲通过微信公众平台优化处理步骤：专业方向选择{教学办发布专业方向统计的通知→学生进行专业方向选择→教学办进行统计}
 
 ## [Features](https://github.com/LauItachi/WeChatPlatformApplication/wiki#features)
 
-- Simplify [work in teaching assistant](https://github.com/LauItachi/WeChatPlatformApplication/wiki) by using WeChatPlatform.
+- Simplify work in teaching assistant by using WeChatPlatform.
 - Integrate SpringBoot, SpringSecurity, SpringMVC , SpringDataJPA framework to achieve after end of the Web  project.
 - Using JQuery, WeUI to achieve after end of the Web project.
 - Integrate FastBootWeiXin to achieve the WeChat project.
