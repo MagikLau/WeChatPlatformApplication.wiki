@@ -1,6 +1,6 @@
 ## [Home](https://github.com/LauItachi/WeChatPlatformApplication/wiki)
 
-## [Features](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Features)
+## [Features](https://github.com/LauItachi/WeChatPlatformApplication/wiki#features)
 
 ## [How to use](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use)
 
@@ -13,7 +13,7 @@
 - [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#run-on-server)
 - [Remote Debug](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#remote-debug)
 
-## [Stack](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Stack)
+## [Stack](https://github.com/LauItachi/WeChatPlatformApplication/wiki#stack)
 
 ## [Introduction](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Introduction)
 
@@ -21,4 +21,4 @@
 
 ## [Special thanks & Credits](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Special-thanks-&-Credits)
 
-## [Reference](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Reference)
+## [Reference](https://github.com/LauItachi/WeChatPlatformApplication/wiki#reference)
