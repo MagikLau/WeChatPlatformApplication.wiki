@@ -19,6 +19,18 @@
 
 ## [FAQ](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ)
 
+- [微信大坑](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ#1-%E5%BE%AE%E4%BF%A1%E5%A4%A7%E5%9D%91)
+
+- [前端大坑](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ#2-%E5%89%8D%E7%AB%AF%E5%A4%A7%E5%9D%91)
+
+- [后端大坑](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ#3-%E5%90%8E%E7%AB%AF%E5%A4%A7%E5%9D%91)
+
+- [服务器大坑](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ#4-%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%A4%A7%E5%9D%91)
+
+- [故障排除](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ#5-%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4)
+
+- [wiki编写](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ#6-wiki%E7%BC%96%E5%86%99)
+
 ## [Special thanks & Credits](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Special-thanks-&-Credits)
 
 ## [Reference](https://github.com/LauItachi/WeChatPlatformApplication/wiki#reference)
