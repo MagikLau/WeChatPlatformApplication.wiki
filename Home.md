@@ -1,6 +1,8 @@
 Welcome to the WeChatPlatformApplication wiki!
 
+毕设已结束，开始投身wiki~
 
+Through **graduation design** defense on May 19th. **Grade: 94. Level: Excellent.**
 
 ## [Features](https://github.com/LauItachi/WeChatPlatformApplication/wiki#features)
 
