@@ -1,3 +1,5 @@
+[![contact_QQ](https://img.shields.io/badge/contact-QQ-blue.svg)](http://qm.qq.com/cgi-bin/qm/qr?k=KY9ckv4442Vyc6Kwjmno6t9XjO01epjG)
+
 Welcome to the WeChatPlatformApplication wiki!
 
 毕设已结束，开始投身wiki~
