@@ -164,7 +164,11 @@ server.port=443
 
 5. OAuth2.0网页授权[体验接口权限表->网页服务->网页帐号->修改]
 
-   用户在网页授权页同意授权给公众号后，微信会将授权数据传给一个回调页面，回调页面需在此域名下，以确保安全可靠。沙盒号回调地址支持域名和ip，正式公众号回调地址只支持域名。 
+   ![OAuth2.0网页授权.png](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/OAuth2.0%E7%BD%91%E9%A1%B5%E6%8E%88%E6%9D%83.png) 
+
+   用户在网页授权页同意授权给公众号后，微信会将授权数据传给一个回调页面，回调页面需在此域名下，以确保安全可靠。沙盒号回调地址支持域名和ip，正式公众号回调地址只支持域名。 (不用加http，直接写域名或ip就行)
+
+   ![授权回调页面域名.png](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/%E6%8E%88%E6%9D%83%E5%9B%9E%E8%B0%83%E9%A1%B5%E9%9D%A2%E5%9F%9F%E5%90%8D.png) 
 
    授权回调页面域名——{Your IP or Domain}
 
@@ -176,7 +180,9 @@ server.port=443
    wx.mvc.interceptor.includePatterns[0]=/wx/**
    ```
 
-   
+   若出现Error10003，便是5这项没配置了
+
+   ![WeChatError10003.jpg](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/WeChatError10003.jpg) 
 
 #### [Run on Server](https://github.com/LauItachi/WeChatPlatformApplication/wiki/How-to-use#run-on-server)
 
