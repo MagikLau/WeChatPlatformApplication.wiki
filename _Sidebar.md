@@ -17,6 +17,10 @@
 
 ## [Introduction](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Introduction)
 
+* [Main functions](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Introduction#main-functions)
+* [System structure diagram](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Introduction#system-structure-diagram)
+* [Core processing logic](https://github.com/LauItachi/WeChatPlatformApplication/wiki/Introduction#core-processing-logic-eg-binding-)
+
 ## [FAQ](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ)
 
 - [微信大坑](https://github.com/LauItachi/WeChatPlatformApplication/wiki/FAQ#1-%E5%BE%AE%E4%BF%A1%E5%A4%A7%E5%9D%91)
