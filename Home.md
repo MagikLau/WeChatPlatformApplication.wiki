@@ -2,7 +2,7 @@
 
 Welcome to the WeChatPlatformApplication wiki!
 
-毕设已结束，开始投身wiki~
+微信测试号：![微信测试号](https://github.com/LauItachi/WeChatPlatformApplication/blob/master/Wiki/%E5%BE%AE%E4%BF%A1%E6%B5%8B%E8%AF%95%E5%8F%B7.png?raw=true)
 
 Through **graduation design** defense on May 19th. **Grade: 94. Level: Excellent.**
 
